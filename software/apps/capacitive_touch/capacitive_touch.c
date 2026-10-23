@@ -39,7 +39,7 @@ static void timer_handler(nrf_timer_event_t event, void* context) {
 //  2. Changing to an input and allowing it to float high
 //  3. Either triggering a GPIO interrupt when it becomes high or timing out
 static void start_capacitive_test(void) {
-  // set pin as input and clear it
+  // set pin as output and clear it
   nrf_gpio_cfg(TOUCH_LOGO, NRF_GPIO_PIN_DIR_OUTPUT, NRF_GPIO_PIN_INPUT_DISCONNECT,
       NRF_GPIO_PIN_NOPULL, NRF_GPIO_PIN_S0S1, NRF_GPIO_PIN_NOSENSE);
   nrf_gpio_pin_clear(TOUCH_LOGO);
